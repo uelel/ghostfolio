@@ -25,3 +25,4 @@ This app allows maintenance of a dividend portfolio:
 
 - Research tab: autosave when clicking outside text fields
 - Valuation tab: show valuations from oldest (top) to latest (bottom)
+- Financials tab: add additional fields for banks - deposits, other?
