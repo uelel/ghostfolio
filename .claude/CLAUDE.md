@@ -26,3 +26,5 @@ This app allows maintenance of a dividend portfolio:
 - Research tab: autosave when clicking outside text fields
 - Valuation tab: show valuations from oldest (top) to latest (bottom)
 - Financials tab: add additional fields for banks - deposits, other?
+- Research tab: highlight the bullet textarea border with the same color as other components
+- Research tab: allow selecting all bullet points on multiple lines at once
