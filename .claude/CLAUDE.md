@@ -28,3 +28,4 @@ This app allows maintenance of a dividend portfolio:
 - Financials tab: add additional fields for banks - deposits, other?
 - Research tab: highlight the bullet textarea border with the same color as other components
 - Research tab: allow selecting all bullet points on multiple lines at once
+- Research tab: wrapped bullet points show only the first line by default, other lines are displayed only by clicking the row. display all point lines by deafult
